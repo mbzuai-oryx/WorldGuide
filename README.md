@@ -21,6 +21,10 @@
   <img src="assets/WorldGuide_main_v11.png" alt="WorldGuide Architecture" width="95%"/>
 </p>
 
+## News
+
+- WorldGuide is accepted to ICLR 2027! 🎉
+
 ## Overview
 
 **WorldGuide** is a framework for long-horizon, interactive world modeling. It decomposes multi-step procedures into atomic actions and executes them in a closed loop:
